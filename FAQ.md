@@ -4,11 +4,26 @@ Almost all of the controls on the Desktop Application window have tooltips, so b
 
 If you can't find an answer to your question here, you can [search for it on our subreddit](https://www.reddit.com/r/OVRdrop/search?q=&restrict_sr=on&sort=relevance&t=all) or [ask about it on our subreddit](https://www.reddit.com/r/OVRdrop/submit?selftext=true).
 
-___
+====
+### Table of Contents
+- How do I use OVRdrop?
+- Can I target the Vive's Camera?
+- How can I change the "target window" being cloned into VR?
+- How can I change the transparency of the OVRdrop overlay?
+- How can I simulate the scroll wheel?
+- How can I watch 3d Side-By-Side content?
+
+====
 
 **Q) How do I use OVRdrop?**
 
 A) Start up SteamVR, then start up OVRdrop. From there you're free to jump into VR. You can move the OVRdrop overlay by touching it with your VR controller, and holding the trigger down. You can scale it by first "grabbing" it, then holding the second trigger down and moving the controllers closer or further apart. You can send mouse clicks by aiming at OVRdrop and pulling the trigger and releasing quickly.
+
+___
+
+**Q) Can I target the Vive's Camera?**
+
+A) Maybe. Some users are reporting it works, other users are reporting it doesn't. I assume this is due to USB bandwidth limitations, and is the same reason some users are reporting their Vive camera doesn't work at all.
 
 ___
 
