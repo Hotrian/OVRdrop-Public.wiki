@@ -1,3 +1,29 @@
 Welcome to the FAQ for OVRdrop!
 
+Almost all of the controls on the Desktop Application window have tooltips, so be sure to hover your cursor over a control for a few seconds to see if the tooltip answers your question.
+
 If you can't find an answer to your question here, you can [search for it on our subreddit](https://www.reddit.com/r/OVRdrop/search?q=&restrict_sr=on&sort=relevance&t=all) or [ask about it on our subreddit](https://www.reddit.com/r/OVRdrop/submit?selftext=true).
+
+___
+
+**Q) How do I use OVRdrop?**
+
+A) Start up SteamVR, then start up OVRdrop. From there you're free to jump into VR. You can move the OVRdrop overlay by touching it with your VR controller, and holding the trigger down. You can scale it by first "grabbing" it, then holding the second trigger down and moving the controllers closer or further apart. You can send mouse clicks by aiming at OVRdrop and pulling the trigger and releasing quickly.
+
+___
+
+**Q) How can I change the "target window" being cloned into VR?**
+
+A) There are two ways. You can select the dropdown in the top left of the Desktop Application window, or, aim at the OVRdrop Overlay until the "magnifying glass" icon appears at the top left of the overlay. Click that icon by aiming at it and pulling the trigger and releasing quickly. This opens the Application Selection Overlay. From there you can select the "target window" by aiming at it and pulling the trigger, then release it quickly.
+
+___
+
+**Q) How can I change the transparency of the OVRdrop overlay?**
+
+A) There are two ways. You can use the controls in the bottom right of the Desktop Application window, or, aim at the OVRdrop Overlay until the "Open Settings" button appears at the bottom of the overlay. Click that button, then grab the "Transparency" slider that appears in the VR settings panel.
+
+___
+
+**Q) How can I watch 3d Side-By-Side content?**
+
+A) First, you'll need a video player such as [VLC](http://www.videolan.org/index.html). Begin playing your 3d SBS content using your preferred video player, then target your video player using OVRdrop. For optimal enjoyment, fullscreen your video (if possible). If you are using VLC, [you can set a custom Aspect Ratio](https://wiki.videolan.org/VLC_HowTo/Change_the_aspect_ratio/) to match your content. For example, if you are watching a standard 16:9 video in Side-By-Side, [set the aspect ratio to 32:9](http://ovrdrop.hotrian.com/resources/vlcsbsaspect.png). This will result in an unstretched video. Finally, on the Desktop Application window, click the "Additional Settings" button, and check the box next to "Content is Side By Side". This will result in your video appearing in 3d Side-By-Side in VR. If your source content is encoded for Right-Left instead of Left-Right, you can check the box next to "Invert Eyes" to fix the overlay.
