@@ -9,10 +9,6 @@ ___
 ___
 ### Mirrored from:
 
-Direct Capture is currently the fastest method for capturing, but not all Applications will accept being captured in Direct Mode. You can change capture mode with the Dropdown in the Top Left of the Desktop Application View.
-
-
-
 | App Name      | Working | Working w/ Issues | Not working  |
 |:------------- |:-------:|:-----------------:|:------------:|
 | Chrome        | ☑      |                   |              |
