@@ -4,7 +4,8 @@ Almost all of the controls on the Desktop Application window have tooltips, so b
 
 If you can't find an answer to your question here, you can [search for it on our subreddit](https://www.reddit.com/r/OVRdrop/search?q=&restrict_sr=on&sort=relevance&t=all) or [ask about it on our subreddit](https://www.reddit.com/r/OVRdrop/submit?selftext=true).
 
-====
+___
+
 ### Table of Contents
 - How do I use OVRdrop?
 - Can I target the Vive's Camera?
@@ -13,7 +14,7 @@ If you can't find an answer to your question here, you can [search for it on our
 - How can I simulate the scroll wheel?
 - How can I watch 3d Side-By-Side content?
 
-====
+___
 
 **Q) How do I use OVRdrop?**
 
