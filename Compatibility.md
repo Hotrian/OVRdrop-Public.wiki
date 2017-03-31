@@ -2,9 +2,9 @@
 
 ___
 ### Table of Contents
-  - [Applications Mirrored From](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-from)
-  - [Games Mirrored To](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#mirrored-to)
-  - [Games that Support Controller Interaction](https://github.com/Hotrian/OpenVRDesktopDisplayPortal/wiki/Compatibility#controller-integration)
+  - [Applications Mirrored From](https://github.com/Hotrian/OVRdrop-Public/wiki/Compatibility#mirrored-from)
+  - [Games Mirrored To](https://github.com/Hotrian/OVRdrop-Public/wiki/Compatibility#mirrored-to)
+  - [Games that Support Controller Interaction](https://github.com/Hotrian/OVRdrop-Public/wiki/Compatibility#controller-integration)
 
 ___
 ### Mirrored from:
