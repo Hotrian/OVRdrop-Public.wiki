@@ -27,6 +27,8 @@ ___
 
 A) Maybe. Some users are reporting it works, other users are reporting it doesn't. I assume this is due to USB bandwidth limitations, and is the same reason some users are reporting their Vive camera doesn't work at all.
 
+For best results, turn off the camera in SteamVR's Settings - this frees the camera up. I was able to use the camera for several hours straight without any issues.
+
 ___
 
 **Q) My window disappeared and now there's just a faint light where the Overlay was - what happened?**
