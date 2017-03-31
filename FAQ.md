@@ -9,6 +9,7 @@ ___
 ### Table of Contents
 - How do I use OVRdrop?
 - Can I target the Vive's Camera?
+- My window disappeared and now there's just a faint light where the Overlay was - what happened?
 - How can I change the "target window" being cloned into VR?
 - How can I change the transparency of the OVRdrop overlay?
 - How can I simulate the scroll wheel?
@@ -25,6 +26,12 @@ ___
 **Q) Can I target the Vive's Camera?**
 
 A) Maybe. Some users are reporting it works, other users are reporting it doesn't. I assume this is due to USB bandwidth limitations, and is the same reason some users are reporting their Vive camera doesn't work at all.
+
+___
+
+**Q) My window disappeared and now there's just a faint light where the Overlay was - what happened?**
+
+A) Did you somehow minimize the window or move it completely off screen? Unfortunately, the current Capture API can only capture windows which are currently visible on your screen. We're working towards capturing background windows as well, but unfortunately there is no ETA yet.
 
 ___
 
