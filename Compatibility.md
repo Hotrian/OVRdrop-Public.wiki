@@ -83,9 +83,11 @@ If you find that grabbing works but mouse does not, try launching Steam as Admin
 | Out Of Ammo                  | ☑             | ☑          |       |
 | The Lab                      | ☑             | ☑          |       |
 | SteamVR Chaperone Tron Mode  | ☑¹            | ☑¹         |       |
-| SteamVR Dashboard            | ☑¹            | ☑¹         |       |
+| SteamVR Home World           | ☑¹            | ☑¹         |       |
 | SteamVR Dashboard Menu       | ☒¹            | ☒¹         |       |
 | SteamVR Tron Mode            | ☒¹            | ☒¹         |       |
 | TiltBrush                    | ☑             | ☑          |       |
 
-¹: Controller Integration works on the SteamVR Dashboard, but is disabled when you open the Dashboard Menu. The Tron Mode that occurs when you double tap the System Button also breaks interaction, but the Outline Tron Mode that occurs when you get close to chaperone (if enabled) works fine :).
+"SteamVR Home World" is the area you are in when you first launch SteamVR or when no games are running.
+
+¹: Controller Integration works on the SteamVR Home World, but is disabled when you open the Dashboard Menu. The Tron Mode that occurs when you double tap the System Button also breaks interaction, but the Outline Tron Mode that occurs when you get close to chaperone (if enabled) works fine :).
