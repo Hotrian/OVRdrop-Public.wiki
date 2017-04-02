@@ -7,6 +7,7 @@ If you can't find an answer to your question here, you can [search for it on our
 ___
 
 ### Table of Contents
+- Is there going to be a Demo?
 - How do I use OVRdrop?
 - Can I target the Vive's Camera?
 - My window disappeared and now there's just a faint light where the Overlay was - what happened?
@@ -14,6 +15,19 @@ ___
 - How can I change the transparency of the OVRdrop overlay?
 - How can I simulate the scroll wheel?
 - How can I watch 3d Side-By-Side content?
+
+___
+
+**Q) Is there going to be a Demo?**
+
+A) Yes, there should be a demo available shortly.
+
+There will be a few limitations in the demo version:
+- The demo will be time limited.
+- You will be able to use the Save/Load feature while the OVRdrop Demo is still open, but it will not actually save to the disk, so when you restart it will reset everything back to new.
+- The demo will also feature a watermark that cannot be disabled.
+
+Otherwise, the demo should be fully featured, so I think this is a fair trade off and a good way to give everyone a taste.
 
 ___
 
