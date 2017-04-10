@@ -18,7 +18,7 @@ ___
 
 ___
 
-**Q) Is there going to be a Demo?**
+#### Q) Is there going to be a Demo?
 
 A) Yes, there should be a demo available shortly.
 
@@ -31,13 +31,13 @@ Otherwise, the demo should be fully featured, so I think this is a fair trade of
 
 ___
 
-**Q) How do I use OVRdrop?**
+#### Q) How do I use OVRdrop?
 
 A) Start up SteamVR, then start up OVRdrop. From there you're free to jump into VR. You can move the OVRdrop overlay by touching it with your VR controller, and holding the trigger down. You can scale it by first "grabbing" it, then holding the second trigger down and moving the controllers closer or further apart. You can send mouse clicks by aiming at OVRdrop and pulling the trigger and releasing quickly.
 
 ___
 
-**Q) Can I target the Vive's Camera?**
+#### Q) Can I target the Vive's Camera?
 
 A) Maybe. Some users are reporting it works, other users are reporting it doesn't. I assume this is due to USB bandwidth limitations, and is the same reason some users are reporting their Vive camera doesn't work at all.
 
@@ -45,30 +45,30 @@ For best results, turn off the camera in SteamVR's Settings - this frees the cam
 
 ___
 
-**Q) My window disappeared and now there's just a faint light where the Overlay was - what happened?**
+#### Q) My window disappeared and now there's just a faint light where the Overlay was - what happened?
 
 A) Did you somehow minimize the window or move it completely off screen? Unfortunately, the current Capture API can only capture windows which are currently visible on your screen. We're working towards capturing background windows as well, but unfortunately there is no ETA yet.
 
 ___
 
-**Q) How can I change the "target window" being cloned into VR?**
+#### Q) How can I change the "target window" being cloned into VR?
 
 A) There are two ways. You can select the dropdown in the top left of the Desktop Application window, or, aim at the OVRdrop Overlay until the "magnifying glass" icon appears at the top left of the overlay. Click that icon by aiming at it and pulling the trigger and releasing quickly. This opens the Application Selection Overlay. From there you can select the "target window" by aiming at it and pulling the trigger, then release it quickly.
 
 ___
 
-**Q) How can I change the transparency of the OVRdrop overlay?**
+#### Q) How can I change the transparency of the OVRdrop overlay?
 
 A) There are two ways. You can use the controls in the bottom right of the Desktop Application window, or, aim at the OVRdrop Overlay until the "Open Settings" button appears at the bottom of the overlay. Click that button, then grab the "Transparency" slider that appears in the VR settings panel.
 
 ___
 
-**Q) How can I simulate the scroll wheel?**
+#### Q) How can I simulate the scroll wheel?
 
 A) By default, aim at the application, squeeze the grips, and slide your finger either vertically or horizontally along the Touchpad. You can disable the requirement for holding down the grips under the "Additional Settings" in the Desktop Application window.
 
 ___
 
-**Q) How can I watch 3d Side-By-Side content?**
+#### Q) How can I watch 3d Side-By-Side content?
 
 A) First, you'll need a video player such as [VLC](http://www.videolan.org/index.html). Begin playing your 3d SBS content using your preferred video player, then target your video player using OVRdrop. For optimal enjoyment, fullscreen your video (if possible). If you are using VLC, [you can set a custom Aspect Ratio](https://wiki.videolan.org/VLC_HowTo/Change_the_aspect_ratio/) to match your content. For example, if you are watching a standard 16:9 video in Side-By-Side, [set the aspect ratio to 32:9](http://ovrdrop.hotrian.com/resources/vlcsbsaspect.png). This will result in an unstretched video. On the Desktop Application window, click the "Additional Settings" button, and check the box next to "Content is Side By Side". This will result in your video appearing in 3d Side-By-Side in VR. If your source content is encoded for Right-Left instead of Left-Right, you can check the box next to "Invert Eyes" to fix the appearance of the overlay. Finally, and for optimal enjoyment, adjust the window crop settings at the top of the Desktop Application window to crop out the black borders above/below your video (if applicable).
