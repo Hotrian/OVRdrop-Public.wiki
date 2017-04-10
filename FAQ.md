@@ -7,14 +7,14 @@ If you can't find an answer to your question here, you can [search for it on our
 ___
 
 ### Table of Contents
-- Is there going to be a Demo?
-- How do I use OVRdrop?
-- Can I target the Vive's Camera?
-- My window disappeared and now there's just a faint light where the Overlay was - what happened?
-- How can I change the "target window" being cloned into VR?
-- How can I change the transparency of the OVRdrop overlay?
-- How can I simulate the scroll wheel?
-- How can I watch 3d Side-By-Side content?
+- [Is there going to be a Demo?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-is-there-going-to-be-a-demo)
+- [How do I use OVRdrop?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-do-i-use-ovrdrop)
+- [Can I target the Vive's Camera?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-can-i-target-the-vives-camera)
+- [My window disappeared and now there's just a faint light where the Overlay was - what happened?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-my-window-disappeared-and-now-theres-just-a-faint-light-where-the-overlay-was---what-happened)
+- [How can I change the "target window" being cloned into VR?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-change-the-target-window-being-cloned-into-vr)
+- [How can I change the transparency of the OVRdrop overlay?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-change-the-transparency-of-the-ovrdrop-overlay)
+- [How can I simulate the scroll wheel?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-simulate-the-scroll-wheel)
+- [How can I watch 3d Side-By-Side content?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-watch-3d-side-by-side-content)
 
 ___
 
