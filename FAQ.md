@@ -15,7 +15,7 @@ ___
 - [How can I change the transparency of the OVRdrop overlay?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-change-the-transparency-of-the-ovrdrop-overlay)
 - [How can I simulate the scroll wheel?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-simulate-the-scroll-wheel)
 - [How can I watch 3d Side-By-Side content?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-can-i-watch-3d-side-by-side-content)
-
+- [How do I access the 'Experimental' beta, or some other beta?](https://github.com/Hotrian/OVRdrop-Public/wiki/FAQ#q-how-do-i-access-the-experimental-beta-or-some-other-beta)
 ___
 
 #### Q) Is there going to be a Demo?
@@ -72,3 +72,16 @@ ___
 #### Q) How can I watch 3d Side-By-Side content?
 
 A) First, you'll need a video player such as [VLC](http://www.videolan.org/index.html). Begin playing your 3d SBS content using your preferred video player, then target your video player using OVRdrop. For optimal enjoyment, fullscreen your video (if possible). If you are using VLC, [you can set a custom Aspect Ratio](https://wiki.videolan.org/VLC_HowTo/Change_the_aspect_ratio/) to match your content. For example, if you are watching a standard 16:9 video in Side-By-Side, [set the aspect ratio to 32:9](http://ovrdrop.hotrian.com/resources/vlcsbsaspect.png). This will result in an unstretched video. On the Desktop Application window, click the "Additional Settings" button, and check the box next to "Content is Side By Side". This will result in your video appearing in 3d Side-By-Side in VR. If your source content is encoded for Right-Left instead of Left-Right, you can check the box next to "Invert Eyes" to fix the appearance of the overlay. Finally, and for optimal enjoyment, adjust the window crop settings at the top of the Desktop Application window to crop out the black borders above/below your video (if applicable).
+
+___
+
+#### Q) How do I access the 'Experimental' beta, or some other beta?
+
+A) You can access the Experimental beta by
+
+- Right click OVRdrop in your Steam Library
+- Click `Properties`
+- Click on the `BETAS` tab
+- In the dropdown under `Select the beta you would like to opt into:`, select `experimental -`
+
+If you for some reason cannot open the dropdown (I sometimes find it will not open), try using the Up/Down arrows to navigate the dropdown. You may have to click to a different tab, then come back to the `BETAS` tab for the arrows to select the dropdown.
