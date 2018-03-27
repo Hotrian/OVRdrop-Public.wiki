@@ -37,8 +37,8 @@ Despite the fact these are secret access codes, some were created for public usa
 |:--------------- |:---------------- | -----:|
 | experimental_2  | experimental     |       |
 | farinhir        | farinhirfarinhir |       |
-| v1.0.5p8        | ELfDQ39UtGRm     |       |
-| v1.0.5p13       | SjN3DjtGq47c     |       |
-| v1.0.5p22       | vp7D5BpyKTcu     |       |
+| v1.0.5p8        | ELfDQ39UtGRm     | [Link](https://gist.github.com/Hotrian/bc0a3059f40e8166e6e9bd5b60a6ba74) |
+| v1.0.5p13       | SjN3DjtGq47c     | [Link](http://steamcommunity.com/app/586210/discussions/2/1697168437866221988/#c1697168437867368643) |
+| v1.0.5p22       | vp7D5BpyKTcu     | [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/) |
 
 **Please Note:** You may have to restart Steam if the build was added since you logged in.
