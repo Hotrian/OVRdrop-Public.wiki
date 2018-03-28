@@ -35,13 +35,18 @@ Despite the fact these are secret access codes, some were created for public usa
 
 | Build           | Code             | Notes |
 |:--------------- |:---------------- |:-----:|
-| experimental_2  | experimental     |       |
-| farinhir        | farinhirfarinhir | [1] |
+| v1.0.3          |                  | [0] |
+| experimental    |                  | [1] |
+| experimental_2  | experimental     | [2] |
+| farinhir        | farinhirfarinhir | [3] |
 | v1.0.5p8        | ELfDQ39UtGRm     | [Link](https://gist.github.com/Hotrian/bc0a3059f40e8166e6e9bd5b60a6ba74) |
 | v1.0.5p13       | SjN3DjtGq47c     | [Link](http://steamcommunity.com/app/586210/discussions/2/1697168437866221988/#c1697168437867368643) |
 | v1.0.5p22       | vp7D5BpyKTcu     | [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/dwe2pgf/) |
 | v1.0.5p23       | T9EmNH5XFVwV| [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/dwe6y4v/) |
 
-[1] = Same as `experimental_2` -- for users who lose access due to an unidentified Steam bug.
+[0] = For users who experience the gray/white screen issue. This is caused by undetermined differences between the v1.0.3 and v1.0.4 capture drivers, so v1.0.3 is still around for users whose system still rejects the new driver :/. Can you [help?](https://gist.github.com/Hotrian/1a3ae7b3c1725650151262dd6d319ecb)
+[1] = Public experimental build. Directly upstream from `main`. Builds on this branch are being tested for final stability before becoming the default build.
+[2] = Private experimental build. Directly upstream from `experimental`. Builds on this branch are likely to have lingering minor bugs and issues which the typical user would not expect, and is likely to encounter. Only use if you are prepared for the chance of unexpected issues.
+[3] = Same as `experimental_2` -- for users who lose access due to an unidentified Steam bug.
 
 **Please Note:** You may have to restart Steam if the build was added since you logged in.
