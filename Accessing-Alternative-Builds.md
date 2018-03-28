@@ -4,6 +4,8 @@ There are a number of alternative versions of OVRdrop, some of which are intende
 
 You can access the public alternative builds through Steam, although some may require an access code to appear.
 
+**[Click here to skip to Access Codes](#access-code-list)**
+
 ## Accessing Alternative Builds
 
 To select an alternative build, follow these steps:
