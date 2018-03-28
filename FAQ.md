@@ -84,4 +84,4 @@ A) You can access the Experimental beta by
 - Click on the `BETAS` tab
 - In the dropdown under `Select the beta you would like to opt into:`, select `experimental -`
 
-If you for some reason cannot open the dropdown (I sometimes find it will not open), try using the Up/Down arrows to navigate the dropdown. You may have to click to a different tab, then come back to the `BETAS` tab for the arrows to select the dropdown.
+Please see [Accessing Alternative Builds](https://github.com/Hotrian/OVRdrop-Public/wiki/Accessing-Alternative-Builds) for a more detailed guide with a list of access codes.
