@@ -39,7 +39,8 @@ Despite the fact these are secret access codes, some were created for public usa
 | farinhir        | farinhirfarinhir | [1] |
 | v1.0.5p8        | ELfDQ39UtGRm     | [Link](https://gist.github.com/Hotrian/bc0a3059f40e8166e6e9bd5b60a6ba74) |
 | v1.0.5p13       | SjN3DjtGq47c     | [Link](http://steamcommunity.com/app/586210/discussions/2/1697168437866221988/#c1697168437867368643) |
-| v1.0.5p22       | vp7D5BpyKTcu     | [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/) |
+| v1.0.5p22       | vp7D5BpyKTcu     | [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/dwe2pgf/) |
+| v1.0.5p23       | T9EmNH5XFVwV| [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/dwe6y4v/) |
 
 [1] = Same as `experimental_2` -- for users who lose access due to an unidentified Steam bug.
 
