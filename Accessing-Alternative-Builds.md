@@ -20,7 +20,7 @@ To select an alternative build, follow these steps:
 
     ![Betas Tab](https://i.imgur.com/HaxTALo.png)
 
-4. Enter your [Desired Access Code](#access-code-list) and click `Check Code` (optional).
+4. (Optional) Enter your [Desired Access Code](#access-code-list) and click `Check Code`.
     - **Please Note:** You may have to restart Steam if the build was added since you logged in.
 
     ![Code Entry](https://i.imgur.com/IFGjkJ7.png)
