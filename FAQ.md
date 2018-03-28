@@ -20,7 +20,7 @@ ___
 
 #### Q) Is there going to be a Demo?
 
-A) Yes, there should be a demo available shortly.
+A) Yes, there should be a demo available shortly. (2018 me says I took to long.. sorry guys.. ♥)
 
 There will be a few limitations in the demo version:
 - The demo will be time limited.
