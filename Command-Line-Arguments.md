@@ -50,45 +50,51 @@ ___
 
   - OVRdrop is Made with Unity. Some of [Unity's Standalone Command Line Arguments](https://docs.unity3d.com/Manual/CommandLineArguments.html) are useful, such as `-show-screen-selector`.
 
-  - `-target-exe "Application.exe"`
-    - Attempts to target a given application automatically on startup by its exe
-    - Examples:
-      - -target-exe "firefox.exe"
-      - -target-exe "taskmgr.exe"
-      - -target-exe "vrmonitor.exe"
-  - `-target-title "Window Title Here"`
-    - Attempts to target a given window automatically on startup by its name
-    - Examples:
-      - -target-title "Mozilla Firefox"
-      - -target-title "Task Manager"
-      - -target-title "SteamVR Status"
   - `-cameraKeepAlive`
     - Version requirement unknown
     - Prevents the WebCam stream from shutting down when the Overlay is Disabled. This is useful for certain WebCam sources which error out when activated multiple times. Normally this shouldn't be needed, but can sometimes fix issues with the WebCam and the Overlay toggle. Has no effect on non-camera sources.
     - Example:
-      - -cameraKeepAlive
+      - `-cameraKeepAlive`
   - `-hotkeys "Hotkey File Name"`
     - Requires v1.0.5q7 or newer
     - Uses a specific file for hotkeys
     - Examples:
-      - -hotkeys "Default"
+      - `-hotkeys "Default"`
          - This uses `savedHotkeySettings.xml`, the default file
-      - -hotkeys "1"
+      - `-hotkeys "1"`
          - This uses `savedHotkeys_1.xml`
-      - -hotkeys "2"
+      - `-hotkeys "2"`
          - This uses `savedHotkeys_2.xml`
   - `-profile "Profile Name"`
     - Requires v1.0.5q7 or newer
     - Attempts to automatically load the specified profile
     - Examples:
-      - -profile "World - Forward Wall"
-      - -profile "World - Left Wall"
-      - -profile "Left Controller - Back Side"
+      - `-profile "World - Forward Wall"`
+      - `-profile "World - Left Wall"`
+      - `-profile "Left Controller - Back Side"`
+
+
+  - `-target-exe "Application.exe"`
+    - Attempts to target a given application automatically on startup by its exe.
+    - Has a lower priority than `-target-title`
+    - Examples:
+      - `-target-exe "firefox.exe"`
+      - `-target-exe "taskmgr.exe"`
+      - `-target-exe "vrmonitor.exe"`
+  - `-target-title "Window Title Here"`
+    - Attempts to target a given window automatically on startup by its name.
+    - Has a higher priority than `-target-exe`
+    - Examples:
+      - `-target-title "Mozilla Firefox"`
+      - `-target-title "Task Manager"`
+      - `-target-title "SteamVR Status"`
   - `-twitchmode`
-    - Attempts to target the Twitch Popout chat, and set the crop to the optimal setting (this is primarily for Twitch streamers)
+    - Attempts to target the Twitch Popout chat, and set the crop to the optimal setting (this is primarily for Twitch streamers).
+    - Has a lower priority than `-youtubemode`, higher than `-target-title`
     - Example:
-      - -twitchmode
+      - `-twitchmode`
   - `-youtubemode`
-    - Attempts to target the YouTube Popout chat, and set the crop to the optimal setting (this is primarily for YouTube streamers)
+    - Attempts to target the YouTube Popout chat, and set the crop to the optimal setting (this is primarily for YouTube streamers).
+    - Has a higher priority than `-twitchmode`
     - Example:
-      - -youtubemode
+      - `-youtubemode`
