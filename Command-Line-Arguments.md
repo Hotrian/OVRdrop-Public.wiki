@@ -68,7 +68,7 @@ ___
     - Example:
       - -cameraKeepAlive
   - `-hotkeys "Hotkey File Name"`
-    - Requires v1.0.5q8 or newer
+    - Requires v1.0.5q7 or newer
     - Uses a specific file for hotkeys
     - Examples:
       - -hotkeys "Default"
