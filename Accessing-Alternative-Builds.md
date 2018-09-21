@@ -49,7 +49,7 @@ Despite the fact these are secret access codes, some were created for public usa
 | v1.0.5p26       | fkxKQnkn4jM9     | [Link](https://www.reddit.com/r/OVRdrop/comments/87fb8i/change_scaling_automatically_based_on_program/dwempnk/) |
 | v1.0.5p32       | ZzypsJAz2EsZ     | [Link](https://gist.github.com/Hotrian/a6ffdc42fd2b18d91e5604da3051af99)
 | v1.0.5p85       | XWRjzN6UPaLg     | [Link](https://steamcommunity.com/app/586210/discussions/0/1739964751473457748/#c1739964766313866223)
-| v1.0.5q7        | ZzypsJAz2EsZ     | [Link](https://gist.github.com/Hotrian/040e73dbd45fc1efcc7acba64dc4dfd7)
+| v1.0.5q7        | u6tVX6wXj9CV     | [Link](https://gist.github.com/Hotrian/040e73dbd45fc1efcc7acba64dc4dfd7)
 
 [0] = For users who experience the gray/white screen issue. This is caused by undetermined differences between the v1.0.3 and v1.0.4 capture drivers, so v1.0.3 is still around for users whose system still rejects the new driver :/. Can you [help?](https://gist.github.com/Hotrian/1a3ae7b3c1725650151262dd6d319ecb)
 
