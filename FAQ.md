@@ -20,14 +20,9 @@ ___
 
 #### Q) Is there going to be a Demo?
 
-A) Yes, there should be a demo available shortly. (2018 me says I took to long.. sorry guys.. ♥)
+A) Yes, there should be a demo available shortly.
 
-There will be a few limitations in the demo version:
-- The demo will be time limited.
-- You will be able to use the Save/Load feature while the OVRdrop Demo is still open, but it will not actually save to the disk, so when you restart it will reset everything back to new.
-- The demo will also feature a watermark that cannot be disabled.
-
-Otherwise, the demo should be fully featured, so I think this is a fair trade off and a good way to give everyone a taste.
+There will be a few limitations in the demo version, but I am still considering what features will be limited.
 
 ___
 
