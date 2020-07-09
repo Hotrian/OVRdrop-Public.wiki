@@ -51,6 +51,7 @@ Despite the fact these are secret access codes, some were created for public usa
 | v1.0.5p85       | XWRjzN6UPaLg     | [Link](https://steamcommunity.com/app/586210/discussions/0/1739964751473457748/#c1739964766313866223)
 | v1.0.5q7        | u6tVX6wXj9CV     | [Link](https://gist.github.com/Hotrian/040e73dbd45fc1efcc7acba64dc4dfd7)
 | v1.0.5q10       | yH47ZVmRTQSJ     | [Link](https://gist.github.com/Hotrian/7597d97855c155b3971feb64761c9d2c)
+| v1.0.5q26       | 3cmp7VKaDEeS     | [4]
 
 
 [0] = For users who experience the gray/white screen issue. This is caused by undetermined differences between the v1.0.3 and v1.0.4 capture drivers, so v1.0.3 is still around for users whose system still rejects the new driver :/. Can you [help?](https://gist.github.com/Hotrian/1a3ae7b3c1725650151262dd6d319ecb)
@@ -60,5 +61,7 @@ Despite the fact these are secret access codes, some were created for public usa
 [2] = Private experimental build. Directly upstream from `experimental`. Builds on this branch are likely to have lingering minor bugs and issues which the typical user would not expect, and is likely to encounter. Only use if you are prepared for the chance of unexpected issues.
 
 [3] = Same as `experimental_2` -- for users who lose access due to an unidentified Steam bug.
+
+[4] = Undocumented for now (Sorry!), adds experimental Tracker support, causes some issues with device auto load.
 
 **Please Note:** You may have to restart Steam if the build was added since you logged in.
