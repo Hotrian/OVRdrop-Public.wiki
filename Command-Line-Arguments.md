@@ -20,9 +20,8 @@ It is possible to activate these from directly inside Steam.
   - You may need to navigate to the `Installed`, `VR`, or `Software` subsections to see it. It is not a "Game", so it may not be displayed by default.
 - Right-click OVRdrop in your Steam Library
 - Click `Properties`
-- On the `General` tab, click `Set Launch Options...`
-- Enter the desired arguments into the box, then click `OK`
-  - For example, `-target-title "Command Prompt"`
+- On the `General` tab, under `Launch Options`, enter the desired arguments into the box, then click the `X` in the upper right corner to close the window and save your changes.
+  - For example, enter `-target-title "Command Prompt"` into the box.
 
 #### Command Line Activation
 
